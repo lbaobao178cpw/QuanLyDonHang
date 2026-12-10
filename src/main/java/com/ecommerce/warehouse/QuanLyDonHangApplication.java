@@ -1,0 +1,12 @@
+package com.ecommerce.warehouse;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class QuanLyDonHangApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(QuanLyDonHangApplication.class, args);
+    }
+}
