@@ -40,7 +40,7 @@ QuanLyDonHang/
 Mặc định `src/main/resources/application.properties` kết nối tới:
 - URL: `jdbc:mysql://localhost:3306/quan_ly_don_hang_kho`
 - Username: `root` (có thể ghi đè qua biến môi trường `DB_USERNAME`)
-- Password: rỗng (có thể ghi đè qua biến môi trường `DB_PASSWORD`)
+- Password: `@123456` (có thể ghi đè qua biến môi trường `DB_PASSWORD`)
 
 ### Bước 3: Chạy ứng dụng Spring Boot
 ```bash
